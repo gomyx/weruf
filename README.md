@@ -102,3 +102,9 @@ Findings go to stdout, diagnostics to stderr. Strict by default, with flags to l
 ## History
 
 - v0.1.0: initial tagged release.
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/weruf/main/docs/telav.md
+- https://raw.githubusercontent.com/fehoz/cojoz/main/docs/musav.md
+- https://raw.githubusercontent.com/fehoz/pahow/main/docs/rozob.md
